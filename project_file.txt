@@ -1,2 +1,3 @@
 Project Started
 Feature Alpha added
+Bug introduced in commit 3
